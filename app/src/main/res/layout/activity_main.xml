@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Policies"
+            android:textSize="36sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="32dp" />
+
+        <Button
+            android:id="@+id/btn_policy"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="POLICY"
+            android:backgroundTint="#6200EE"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btn_category"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:text="PRODUCT\nCATEGORY"
+            android:backgroundTint="#6200EE"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btn_country"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="ORIGIN COUNTRY"
+            android:backgroundTint="#6200EE"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btn_brand"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="BRAND"
+            android:backgroundTint="#6200EE"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:layout_marginBottom="60dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current Policies"
+            android:textSize="32sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="40dp" />
+
+        <Button
+            android:id="@+id/btn_export"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EXPORT AS CSV"
+            android:backgroundTint="#CC0000"
+            android:textColor="#FFFFFF"
+            android:paddingLeft="40dp"
+            android:paddingRight="40dp"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+</ScrollView>
